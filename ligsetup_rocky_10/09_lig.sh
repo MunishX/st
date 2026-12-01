@@ -33,8 +33,9 @@ rm -rf epel-release* RPM-GPG-KEY-EPEL*
 #yum -y install epel-release-latest-10.noarch.rpm
 #rpm --import /tmp/RPM-GPG-KEY-EPEL-10
 
-yum install -y https://dl.fedoraproject.org/pub/epel/epel-release-latest-10.noarch.rpm
+yum install -y https://dl.fedoraproject.org/pub/epel/epel-release-latest-$(rpm --eval %rhel).noarch.rpm
 
+#yum install -y https://dl.fedoraproject.org/pub/epel/epel-release-latest-10.noarch.rpm
 # or
 # yum -y install https://dl.fedoraproject.org/pub/epel/epel-release-latest-9.noarch.rpm
 
