@@ -323,6 +323,14 @@ alias.url += (
 
   " > /etc/lighttpd/enabled/1certbot.conf
 
+if [[ $Setup_IPV6 = 'y' ]]; then
+echo '
+   $SERVER["socket"] == "[::]:80" {
+   }
+   
+' > /etc/lighttpd/enabled/1ipv6.conf
+fi
+
 # start lighttpd
 systemctl start lighttpd
 systemctl status lighttpd
@@ -377,11 +385,6 @@ echo '
    }
 
 ' > /etc/lighttpd/enabled/1ssl_ipv6.conf
-echo '
-   $SERVER["socket"] == "[::]:80" {
-   }
-   
-' > /etc/lighttpd/enabled/1ipv6.conf
 
 fi
 
