@@ -26,6 +26,8 @@
 #firewall-cmd --permanent --zone=public --add-service=https
 #firewall-cmd --add-service=ntp --permanent 
 
+#firewall-cmd --permanent --zone=public --add-interface=eth0
+#firewall-cmd --permanent --zone=public --remove-interface=eth0
 
 #firewall-cmd --permanent --zone=public --add-port=49152-65535/udp  # transmission use these udp ports
 #firewall-cmd --permanent --zone=public --add-port=49152-65535/tcp  # transmission use these udp ports
