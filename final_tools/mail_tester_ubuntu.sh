@@ -22,7 +22,7 @@ wget -O sury.sh https://packages.sury.org/php/README.txt
 chmod 777 sury.sh
 ./sury.sh
 
-sudo apt install -y php7.4 php7.4-cgi php7.4-cli php7.4-common php7.4-curl php7.4-gd php7.4-imap php7.4-intl php7.4-json php7.4-ldap php7.4-mbstring php7.4-mysql php7.4-opcache php7.4-readline php7.4-soap php7.4-xml php7.4-zip php7.4-xmlrpc php-imagick php7.4-bcmath php-dompdf php-fpm php-mysql php7.4-memcache php7.4-memcached php7.4-geoip php7.4-gnupg  php7.4-fpm php7.4-bz2 php7.4-mbstring
+sudo apt install -y php7.4 php7.4-cgi php7.4-cli php7.4-common php7.4-curl php7.4-gd php7.4-imap php7.4-intl php7.4-json php7.4-ldap php7.4-mbstring php7.4-mysql php7.4-opcache php7.4-readline php7.4-soap php7.4-xml php7.4-zip php7.4-xmlrpc php-imagick php7.4-bcmath php-fpm php-mysql php7.4-memcache php7.4-memcached php7.4-geoip php7.4-gnupg  php7.4-fpm php7.4-bz2 php7.4-mbstring
 
 sleep 2
 
