@@ -34,7 +34,11 @@ sleep 2
 # postfix install
 
 apt install sudo sed postfix -y
-sudo sed -i "s/^inet_protocols.*/inet_protocols = ipv4/" /etc/postfix/main.cf
+#sudo sed -i "s/^inet_protocols.*/inet_protocols = ipv4/" /etc/postfix/main.cf
+
+#postconf -e 'inet_protocols = ipv6'
+postconf -e 'inet_protocols = ipv4'
+#postconf -e 'inet_protocols = all'
 
 sudo postconf -e 'smtp_tls_security_level = may'
 sudo postconf -e 'smtpd_tls_security_level = may'
